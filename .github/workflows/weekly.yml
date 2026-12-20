@@ -1,0 +1,38 @@
+name: Weekly LibreTV sources
+
+on:
+  schedule:
+    # Sunday 19:00 UTC = Monday 02:00 Asia/Bangkok
+    - cron: '0 19 * * 0'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'libretv-sources.json'
+      - 'reports/**'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Scan and update sources
+        run: python3 scripts/update_sources.py
+      - name: Commit updated list and report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add libretv-sources.json reports/last-run.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: weekly source update $(date -u +%F)"
+            git push
+          else
+            echo "No changes to commit"
+          fi
