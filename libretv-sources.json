@@ -83,11 +83,6 @@
       "isAdult": false
     },
     {
-      "name": "暴风资源2",
-      "url": "https://bfzy2.tv/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
       "name": "非凡资源2",
       "url": "https://ffzy5.tv/api.php/provide/vod",
       "isAdult": false
@@ -103,11 +98,6 @@
       "isAdult": false
     },
     {
-      "name": "红牛资源2",
-      "url": "https://www.hongniuzy3.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
       "name": "金鹰资源2",
       "url": "https://jinyingzy.com/api.php/provide/vod",
       "isAdult": false
@@ -120,11 +110,6 @@
     {
       "name": "速博资源",
       "url": "https://subocaiji.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "虎牙资源2",
-      "url": "https://huyazy.net/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -173,11 +158,6 @@
       "isAdult": false
     },
     {
-      "name": "天堂资源",
-      "url": "https://dyttzy5.tv/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
       "name": "樱花资源",
       "url": "https://yhzy.cc/api.php/provide/vod",
       "isAdult": false
@@ -185,46 +165,6 @@
     {
       "name": "MG资源",
       "url": "https://caiji.mgzyapi.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "天堂资源2",
-      "url": "https://api.dyttcj.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "极速资源2",
-      "url": "https://www.jisuzy.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "量子资源4",
-      "url": "https://lzizy4.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "魔都资源2",
-      "url": "https://mdzyapi.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "爱奇艺资源2",
-      "url": "https://iqiyizy.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "暴风资源3",
-      "url": "https://app.bfzyapi.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "非凡资源3",
-      "url": "https://api.ffzyapi.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "百度资源2",
-      "url": "https://bdzy1.com/api.php/provide/vod",
       "isAdult": false
     },
     {

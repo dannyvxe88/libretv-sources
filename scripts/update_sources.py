@@ -38,6 +38,8 @@ else:
     except Exception:
         SSL_CTX = ssl.create_default_context()
 
+MAX_SOURCES = 40  # keep search reliable (47+ concurrent sources started timing out)
+
 SOURCE_LISTS = [
     "https://raw.githubusercontent.com/loloshilele/libretv-sources/main/dist/libretv-sources.json",
     "https://raw.githubusercontent.com/erxuw196/libretv-sources/main/libretv-sources.json",
@@ -328,6 +330,12 @@ def main() -> int:
             }
         )
     accepted_new.sort(key=lambda x: (-x["_relevance"], x["name"]))
+    room = max(0, MAX_SOURCES - len(base_sources))
+    if len(accepted_new) > room:
+        deferred = accepted_new[room:]
+        accepted_new = accepted_new[:room]
+        for x in deferred:
+            rejected.append({"name": x["name"], "url": x["url"], "reason": "weekly cap reached"})
     print(f"new accepted: {len(accepted_new)}; rejected: {len(rejected)}", flush=True)
 
     # 3) baseline play checks (diagnostic only)
