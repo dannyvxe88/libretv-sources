@@ -1,24 +1,11 @@
 {
-  "updatedAt": "2026-12-20T11:54:42.871104+00:00",
+  "updatedAt": "2026-12-20T11:56:31.326617+00:00",
   "sources": 47,
   "liveSources": 5,
-  "baseline": 45,
-  "baselineFailed": 1,
-  "newAccepted": 2,
-  "newAcceptedList": [
-    {
-      "name": "itv 07",
-      "url": "https://api.changzhang.tv/api.php/provide/vod",
-      "sample": "庆余年之风起沧州",
-      "play": "200/m3u8"
-    },
-    {
-      "name": "母鸡资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "sample": "庆余年 第一季",
-      "play": "206/m3u8"
-    }
-  ],
+  "baseline": 47,
+  "baselineFailed": 0,
+  "newAccepted": 0,
+  "newAcceptedList": [],
   "candidateLists": [
     "loloshilele/libretv-sources -> 45 entries, 27 new",
     "erxuw196/libretv-sources -> 64 entries, 45 new",
@@ -44,7 +31,7 @@
       "relevance": 11,
       "sample": "庆余年 第一季",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "404/http"
     },
     {
       "name": "量子资源",
@@ -53,7 +40,7 @@
       "relevance": 3,
       "sample": "庆余年第二季",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "404/http"
     },
     {
       "name": "非凡资源",
@@ -62,7 +49,7 @@
       "relevance": 8,
       "sample": "庆余年第二季粤语",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "403/http"
     },
     {
       "name": "电影天堂",
@@ -71,7 +58,7 @@
       "relevance": 7,
       "sample": "庆余年 第一季",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "403/http"
     },
     {
       "name": "极速资源",
@@ -80,7 +67,7 @@
       "relevance": 8,
       "sample": "庆余年 第二季",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "ERR"
     },
     {
       "name": "如意资源",
@@ -98,7 +85,7 @@
       "relevance": 8,
       "sample": "庆余年 第二季",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "ERR"
     },
     {
       "name": "新狼资源",
@@ -107,7 +94,7 @@
       "relevance": 8,
       "sample": "庆余年 第二季",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "ERR"
     },
     {
       "name": "豪华资源",
@@ -116,7 +103,7 @@
       "relevance": 8,
       "sample": "庆余年 第二季",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "ERR"
     },
     {
       "name": "红牛资源",
@@ -143,7 +130,7 @@
       "relevance": 8,
       "sample": "庆余年 第二季",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "ERR"
     },
     {
       "name": "魔都资源",
@@ -152,7 +139,7 @@
       "relevance": 3,
       "sample": "庆余年之风起沧州",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "206/m3u8"
     },
     {
       "name": "1080资源库",
@@ -161,7 +148,7 @@
       "relevance": 5,
       "sample": "庆余年第二季粤语",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "403/http"
     },
     {
       "name": "爱坤资源",
@@ -170,7 +157,7 @@
       "relevance": 3,
       "sample": "庆余年第二季",
       "m3u8": true,
-      "play": "500/http"
+      "play": "200/m3u8"
     },
     {
       "name": "爱奇艺资源",
@@ -179,7 +166,7 @@
       "relevance": 2,
       "sample": "庆余年第二季",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "206/other"
     },
     {
       "name": "暴风资源2",
@@ -188,7 +175,7 @@
       "relevance": 11,
       "sample": "庆余年 第一季",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "404/http"
     },
     {
       "name": "非凡资源2",
@@ -197,7 +184,7 @@
       "relevance": 8,
       "sample": "庆余年第二季粤语",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "403/http"
     },
     {
       "name": "量子资源2",
@@ -206,7 +193,7 @@
       "relevance": 3,
       "sample": "庆余年第二季",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "404/http"
     },
     {
       "name": "量子资源3",
@@ -215,7 +202,7 @@
       "relevance": 3,
       "sample": "庆余年第二季",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "404/http"
     },
     {
       "name": "红牛资源2",
@@ -242,7 +229,7 @@
       "relevance": 8,
       "sample": "庆余年 第二季",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "ERR"
     },
     {
       "name": "速博资源",
@@ -251,7 +238,7 @@
       "relevance": 8,
       "sample": "庆余年 第二季",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "ERR"
     },
     {
       "name": "虎牙资源2",
@@ -260,7 +247,7 @@
       "relevance": 8,
       "sample": "庆余年 第二季",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "ERR"
     },
     {
       "name": "百度资源",
@@ -269,7 +256,7 @@
       "relevance": 2,
       "sample": "庆余年第一季特别版",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "403/http"
     },
     {
       "name": "360资源",
@@ -287,7 +274,7 @@
       "relevance": 8,
       "sample": "庆余年 第二季",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "ERR"
     },
     {
       "name": "优质资源",
@@ -296,7 +283,7 @@
       "relevance": 5,
       "sample": "庆余年第二季粤语",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "403/http"
     },
     {
       "name": "高清资源",
@@ -305,7 +292,7 @@
       "relevance": 5,
       "sample": "庆余年第二季粤语",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "403/http"
     },
     {
       "name": "大众资源",
@@ -323,16 +310,16 @@
       "relevance": 11,
       "sample": "庆余年之大赵逍遥王",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "206/m3u8"
     },
     {
       "name": "HG资源",
       "url": "https://hong.hgyx.vip/api.php/provide/vod",
-      "ok": false,
-      "relevance": 0,
-      "sample": "",
-      "m3u8": false,
-      "play": "no-m3u8"
+      "ok": true,
+      "relevance": 13,
+      "sample": "庆余年 第二季粤语",
+      "m3u8": true,
+      "play": "403/http"
     },
     {
       "name": "久久资源",
@@ -341,7 +328,7 @@
       "relevance": 7,
       "sample": "庆余年，全世界都以为我是废物太子",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "403/http"
     },
     {
       "name": "天堂资源",
@@ -350,7 +337,7 @@
       "relevance": 7,
       "sample": "庆余年 第一季",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "403/http"
     },
     {
       "name": "樱花资源",
@@ -368,7 +355,7 @@
       "relevance": 4,
       "sample": "庆余年第一季特别版",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "403/http"
     },
     {
       "name": "天堂资源2",
@@ -377,7 +364,7 @@
       "relevance": 7,
       "sample": "庆余年 第一季",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "403/http"
     },
     {
       "name": "极速资源2",
@@ -386,7 +373,7 @@
       "relevance": 8,
       "sample": "庆余年 第二季",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "ERR"
     },
     {
       "name": "量子资源4",
@@ -395,7 +382,7 @@
       "relevance": 3,
       "sample": "庆余年第二季",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "404/http"
     },
     {
       "name": "魔都资源2",
@@ -404,7 +391,7 @@
       "relevance": 3,
       "sample": "庆余年之风起沧州",
       "m3u8": true,
-      "play": "200/m3u8"
+      "play": "206/m3u8"
     },
     {
       "name": "爱奇艺资源2",
@@ -413,7 +400,7 @@
       "relevance": 2,
       "sample": "庆余年第二季",
       "m3u8": true,
-      "play": "206/other"
+      "play": "206/m3u8"
     },
     {
       "name": "暴风资源3",
@@ -422,7 +409,7 @@
       "relevance": 11,
       "sample": "庆余年 第一季",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "404/http"
     },
     {
       "name": "非凡资源3",
@@ -431,7 +418,7 @@
       "relevance": 8,
       "sample": "庆余年第二季粤语",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "403/http"
     },
     {
       "name": "百度资源2",
@@ -440,6 +427,24 @@
       "relevance": 2,
       "sample": "庆余年第一季特别版",
       "m3u8": true,
+      "play": "403/http"
+    },
+    {
+      "name": "ITV07资源",
+      "url": "https://api.changzhang.tv/api.php/provide/vod",
+      "ok": true,
+      "relevance": 9,
+      "sample": "庆余年之风起沧州",
+      "m3u8": true,
+      "play": "200/m3u8"
+    },
+    {
+      "name": "母鸡资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "ok": true,
+      "relevance": 2,
+      "sample": "庆余年 第一季",
+      "m3u8": true,
       "play": "206/m3u8"
     }
   ],
@@ -447,7 +452,7 @@
     {
       "name": "无尽资源站",
       "url": "https://api.wujinapi.me/api.php/provide/vod",
-      "reason": "HTTP 403, non-JSON"
+      "reason": "no relevant results"
     },
     {
       "name": "最大资源站",
@@ -487,7 +492,7 @@
     {
       "name": "索尼采集站",
       "url": "https://suonizy.net/api.php/provide/vod",
-      "reason": "HTTP 403, non-JSON"
+      "reason": "HTTP 200, non-JSON"
     },
     {
       "name": "樱花资源站",
@@ -532,7 +537,7 @@
     {
       "name": "无尽资源",
       "url": "https://api.wujinapi.net/api.php/provide/vod",
-      "reason": "HTTP 403, non-JSON"
+      "reason": "no relevant results"
     },
     {
       "name": "金鹰",
@@ -562,7 +567,7 @@
     {
       "name": "U酷88",
       "url": "https://api.ukuapi88.com/api.php/provide/vod",
-      "reason": "play check 502/http"
+      "reason": "play check 403/http"
     },
     {
       "name": "秒播资源",
@@ -582,7 +587,7 @@
     {
       "name": "wujincc",
       "url": "https://api.wujinapi.cc/api.php/provide/vod",
-      "reason": "HTTP 403, non-JSON"
+      "reason": "no relevant results"
     },
     {
       "name": "itv 09",
@@ -657,7 +662,7 @@
     {
       "name": "itv 03",
       "url": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8",
-      "reason": "play check 502/http"
+      "reason": "play check 403/http"
     },
     {
       "name": "csp xml ikun",
@@ -807,7 +812,7 @@
     {
       "name": "U酷资源",
       "url": "http://api.ukuapi.com/api.php/provide/vod",
-      "reason": "play check 502/http"
+      "reason": "play check 403/http"
     },
     {
       "name": "北斗星资源",
@@ -846,5 +851,5 @@
     }
   ],
   "rejectedNewCount": 140,
-  "elapsedSeconds": 82.6
+  "elapsedSeconds": 80.8
 }
