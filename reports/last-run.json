@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T11:56:31.326617+00:00",
-  "sources": 47,
+  "updatedAt": "2026-12-20T13:52:22.569777+00:00",
+  "sources": 35,
   "liveSources": 5,
-  "baseline": 47,
+  "baseline": 35,
   "baselineFailed": 0,
   "newAccepted": 0,
   "newAcceptedList": [],
@@ -139,7 +139,7 @@
       "relevance": 3,
       "sample": "庆余年之风起沧州",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "200/m3u8"
     },
     {
       "name": "1080资源库",
@@ -169,15 +169,6 @@
       "play": "206/other"
     },
     {
-      "name": "暴风资源2",
-      "url": "https://bfzy2.tv/api.php/provide/vod",
-      "ok": true,
-      "relevance": 11,
-      "sample": "庆余年 第一季",
-      "m3u8": true,
-      "play": "404/http"
-    },
-    {
       "name": "非凡资源2",
       "url": "https://ffzy5.tv/api.php/provide/vod",
       "ok": true,
@@ -205,15 +196,6 @@
       "play": "404/http"
     },
     {
-      "name": "红牛资源2",
-      "url": "https://www.hongniuzy3.com/api.php/provide/vod",
-      "ok": true,
-      "relevance": 8,
-      "sample": "庆余年 第二季",
-      "m3u8": true,
-      "play": "206/m3u8"
-    },
-    {
       "name": "金鹰资源2",
       "url": "https://jinyingzy.com/api.php/provide/vod",
       "ok": true,
@@ -234,15 +216,6 @@
     {
       "name": "速博资源",
       "url": "https://subocaiji.com/api.php/provide/vod",
-      "ok": true,
-      "relevance": 8,
-      "sample": "庆余年 第二季",
-      "m3u8": true,
-      "play": "ERR"
-    },
-    {
-      "name": "虎牙资源2",
-      "url": "https://huyazy.net/api.php/provide/vod",
       "ok": true,
       "relevance": 8,
       "sample": "庆余年 第二季",
@@ -310,7 +283,7 @@
       "relevance": 11,
       "sample": "庆余年之大赵逍遥王",
       "m3u8": true,
-      "play": "206/m3u8"
+      "play": "200/m3u8"
     },
     {
       "name": "HG资源",
@@ -331,15 +304,6 @@
       "play": "403/http"
     },
     {
-      "name": "天堂资源",
-      "url": "https://dyttzy5.tv/api.php/provide/vod",
-      "ok": true,
-      "relevance": 7,
-      "sample": "庆余年 第一季",
-      "m3u8": true,
-      "play": "403/http"
-    },
-    {
       "name": "樱花资源",
       "url": "https://yhzy.cc/api.php/provide/vod",
       "ok": true,
@@ -353,78 +317,6 @@
       "url": "https://caiji.mgzyapi.com/api.php/provide/vod",
       "ok": true,
       "relevance": 4,
-      "sample": "庆余年第一季特别版",
-      "m3u8": true,
-      "play": "403/http"
-    },
-    {
-      "name": "天堂资源2",
-      "url": "https://api.dyttcj.com/api.php/provide/vod",
-      "ok": true,
-      "relevance": 7,
-      "sample": "庆余年 第一季",
-      "m3u8": true,
-      "play": "403/http"
-    },
-    {
-      "name": "极速资源2",
-      "url": "https://www.jisuzy.com/api.php/provide/vod",
-      "ok": true,
-      "relevance": 8,
-      "sample": "庆余年 第二季",
-      "m3u8": true,
-      "play": "ERR"
-    },
-    {
-      "name": "量子资源4",
-      "url": "https://lzizy4.com/api.php/provide/vod",
-      "ok": true,
-      "relevance": 3,
-      "sample": "庆余年第二季",
-      "m3u8": true,
-      "play": "404/http"
-    },
-    {
-      "name": "魔都资源2",
-      "url": "https://mdzyapi.com/api.php/provide/vod",
-      "ok": true,
-      "relevance": 3,
-      "sample": "庆余年之风起沧州",
-      "m3u8": true,
-      "play": "206/m3u8"
-    },
-    {
-      "name": "爱奇艺资源2",
-      "url": "https://iqiyizy.com/api.php/provide/vod",
-      "ok": true,
-      "relevance": 2,
-      "sample": "庆余年第二季",
-      "m3u8": true,
-      "play": "206/m3u8"
-    },
-    {
-      "name": "暴风资源3",
-      "url": "https://app.bfzyapi.com/api.php/provide/vod",
-      "ok": true,
-      "relevance": 11,
-      "sample": "庆余年 第一季",
-      "m3u8": true,
-      "play": "404/http"
-    },
-    {
-      "name": "非凡资源3",
-      "url": "https://api.ffzyapi.com/api.php/provide/vod",
-      "ok": true,
-      "relevance": 8,
-      "sample": "庆余年第二季粤语",
-      "m3u8": true,
-      "play": "403/http"
-    },
-    {
-      "name": "百度资源2",
-      "url": "https://bdzy1.com/api.php/provide/vod",
-      "ok": true,
-      "relevance": 2,
       "sample": "庆余年第一季特别版",
       "m3u8": true,
       "play": "403/http"
@@ -505,6 +397,11 @@
       "reason": "no relevant results"
     },
     {
+      "name": "虎牙资源站",
+      "url": "https://huyazy.net/api.php/provide/vod",
+      "reason": "duplicate play host"
+    },
+    {
       "name": "黑料资源站",
       "url": "https://heiliaozyapi.com/api.php/provide/vod",
       "reason": "no relevant results"
@@ -522,7 +419,7 @@
     {
       "name": "艾旦资源站",
       "url": "https://lovedan.net/api.php/provide/vod",
-      "reason": "play check ERR"
+      "reason": "HTTP 403, non-JSON"
     },
     {
       "name": "越南资源站",
@@ -538,6 +435,11 @@
       "name": "无尽资源",
       "url": "https://api.wujinapi.net/api.php/provide/vod",
       "reason": "no relevant results"
+    },
+    {
+      "name": "非凡资源",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "reason": "duplicate play host"
     },
     {
       "name": "金鹰",
@@ -575,6 +477,11 @@
       "reason": "play check ERR"
     },
     {
+      "name": "cms bfzy2",
+      "url": "https://bfzy2.tv/api.php/provide/vod",
+      "reason": "duplicate play host"
+    },
+    {
       "name": "csp xml 优质",
       "url": "https://api.1080zyku.com/inc/api_mac10.php",
       "reason": "no relevant results"
@@ -583,6 +490,11 @@
       "name": "cms wujin",
       "url": "https://api.wujinapi.com/api.php/provide/vod",
       "reason": "no relevant results"
+    },
+    {
+      "name": "baofeng2",
+      "url": "https://app.bfzyapi.com/api.php/provide/vod",
+      "reason": "duplicate play host"
     },
     {
       "name": "wujincc",
@@ -635,6 +547,11 @@
       "reason": "duplicate api host"
     },
     {
+      "name": "hongniu3",
+      "url": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "reason": "duplicate play host"
+    },
+    {
       "name": "电影天堂",
       "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json",
       "reason": "duplicate api host"
@@ -652,7 +569,7 @@
     {
       "name": "itv 08",
       "url": "http://dyttzy5.tv/api.php/provide/vod",
-      "reason": "duplicate api host"
+      "reason": "duplicate play host"
     },
     {
       "name": "360资源",
@@ -703,6 +620,11 @@
       "name": "猫眼资源",
       "url": "https://api.maoyanapi.top/api.php/provide/vod",
       "reason": "HTTP 500, non-JSON"
+    },
+    {
+      "name": "魔都资源 b",
+      "url": "https://mdzyapi.com/api.php/provide/vod",
+      "reason": "duplicate api host"
     },
     {
       "name": "魔都动漫",
@@ -818,38 +740,8 @@
       "name": "北斗星资源",
       "url": "http://m3u8.bdxzyapi.com/api.php/provide/vod",
       "reason": "HTTP 0, non-JSON"
-    },
-    {
-      "name": "樱花资源网",
-      "url": "http://m3u8.apiyhzy.com/api.php/provide/vod",
-      "reason": "HTTP 403, non-JSON"
-    },
-    {
-      "name": "闪电资源",
-      "url": "http://sdzyapi.com/api.php/provide/vod",
-      "reason": "HTTP 200, non-JSON"
-    },
-    {
-      "name": "飞速资源",
-      "url": "http://feisuzy.com/api.php/provide/vod",
-      "reason": "HTTP 200, non-JSON"
-    },
-    {
-      "name": "快播资源",
-      "url": "http://www.kuaibozy.com/api.php/provide/vod",
-      "reason": "HTTP 403, non-JSON"
-    },
-    {
-      "name": "百度资源",
-      "url": "http://api.apibdzy.com/api.php/provide/vod",
-      "reason": "duplicate api host"
-    },
-    {
-      "name": "艾旦影视",
-      "url": "http://lovedan.net/api.php/provide/vod",
-      "reason": "play check ERR"
     }
   ],
-  "rejectedNewCount": 140,
-  "elapsedSeconds": 80.8
+  "rejectedNewCount": 148,
+  "elapsedSeconds": 68.0
 }
