@@ -1,11 +1,18 @@
 {
-  "updatedAt": "2026-12-20T13:52:22.569777+00:00",
-  "sources": 35,
+  "updatedAt": "2026-12-20T22:02:21.688805+00:00",
+  "sources": 36,
   "liveSources": 5,
   "baseline": 35,
   "baselineFailed": 0,
-  "newAccepted": 0,
-  "newAcceptedList": [],
+  "newAccepted": 1,
+  "newAcceptedList": [
+    {
+      "name": "360资源站",
+      "url": "https://360zy.com/api.php/provide/vod",
+      "sample": "庆余年第二季",
+      "play": "200/m3u8"
+    }
+  ],
   "candidateLists": [
     "loloshilele/libretv-sources -> 45 entries, 27 new",
     "erxuw196/libretv-sources -> 64 entries, 45 new",
@@ -362,11 +369,6 @@
       "reason": "HTTP 200, non-JSON"
     },
     {
-      "name": "360资源站",
-      "url": "https://360zy.com/api.php/provide/vod",
-      "reason": "play check 502/http"
-    },
-    {
       "name": "红牛资源站",
       "url": "http://hongniuzy2.com/api.php/provide/vod",
       "reason": "duplicate api host"
@@ -414,12 +416,12 @@
     {
       "name": "奥斯卡资源站",
       "url": "https://aosikazy.com/api.php/provide/vod",
-      "reason": "HTTP 200, non-JSON"
+      "reason": "HTTP 0, non-JSON"
     },
     {
       "name": "艾旦资源站",
       "url": "https://lovedan.net/api.php/provide/vod",
-      "reason": "HTTP 403, non-JSON"
+      "reason": "play check ERR"
     },
     {
       "name": "越南资源站",
@@ -574,7 +576,7 @@
     {
       "name": "360资源",
       "url": "https://360zy.com/api.php/seaxml/vod",
-      "reason": "play check 502/http"
+      "reason": "duplicate api host"
     },
     {
       "name": "itv 03",
@@ -729,7 +731,7 @@
     {
       "name": "奥斯卡资源网",
       "url": "http://aosikazy.com/api.php/provide/vod",
-      "reason": "HTTP 200, non-JSON"
+      "reason": "HTTP 0, non-JSON"
     },
     {
       "name": "U酷资源",
@@ -740,8 +742,13 @@
       "name": "北斗星资源",
       "url": "http://m3u8.bdxzyapi.com/api.php/provide/vod",
       "reason": "HTTP 0, non-JSON"
+    },
+    {
+      "name": "樱花资源网",
+      "url": "http://m3u8.apiyhzy.com/api.php/provide/vod",
+      "reason": "HTTP 403, non-JSON"
     }
   ],
-  "rejectedNewCount": 148,
-  "elapsedSeconds": 68.0
+  "rejectedNewCount": 147,
+  "elapsedSeconds": 79.6
 }

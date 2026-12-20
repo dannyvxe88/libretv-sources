@@ -176,6 +176,11 @@
       "name": "母鸡资源",
       "url": "https://mujiziyuan00.com/api.php/provide/vod",
       "isAdult": false
+    },
+    {
+      "name": "360资源站",
+      "url": "https://360zy.com/api.php/provide/vod",
+      "isAdult": false
     }
   ],
   "liveSources": [
